@@ -59,10 +59,8 @@ repositories {
     }
 }
 
-def archaicJar = file(findProperty('archaiclib_jar') ?: 'libs/archaiclib-1.53.0-dev.jar')
-
 dependencies {
-    implementation files(archaicJar)
+    implementation deobf('curse.maven:archaiclib-1792300:9774349')
     implementation cleanroom.userdev(cleanroom_version) {
         accessTransformers.from(accessTransformerNames.collect { "src/main/resources/META-INF/$it" })
     }
@@ -120,10 +118,4 @@ tasks.matching { it.name in ['clearSkiesCheck', 'formatJavaCheck'] }.configureEa
 // TODO: fundamental Foundation issue
 tasks.withType(JavaExec).configureEach {
     systemProperty 'foundation.loadsall', 'true'
-}
-
-tasks.named('compileJava') {
-    doFirst {
-        if (!archaicJar.isFile()) throw new GradleException("Missing ArchaicLib 1.53.0 development JAR: ${archaicJar}. Set -Parchaiclib_jar=... to your authorized copy.")
-    }
 }
