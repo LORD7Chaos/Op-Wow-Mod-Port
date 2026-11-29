@@ -45,6 +45,7 @@ public final class PortRecipes {
         shape(e, "legendary_knife", new ItemStack(Content.knife), "   / A / B ", orb, new ItemStack(Items.BLAZE_ROD));
         shape(e, "legendary_scythe", new ItemStack(Content.scythe), "AA / B / B ", pane, any(Blocks.OBSIDIAN));
         shape(e, "legendary_sword", new ItemStack(Content.sword), " A / A / B ", block, pane);
+        shape(e, "legendary_bow", new ItemStack(Content.bow), " AB/C B/ AB", block, new ItemStack(Items.STRING), pane);
         shape(e, "legendary_helmet", new ItemStack(Content.helmet), "ABA/A A/   ", block, pane);
         shape(e, "legendary_chestplate", new ItemStack(Content.chestplate), "A A/ABA/AAA", block, pane);
         shape(e, "legendary_leggings", new ItemStack(Content.leggings), "AAA/B B/A A", block, pane);

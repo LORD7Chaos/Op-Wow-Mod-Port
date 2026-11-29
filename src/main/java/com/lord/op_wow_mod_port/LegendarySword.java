@@ -24,11 +24,9 @@ final class LegendarySword extends ItemSword {
             String damage = SharedMonsterAttributes.ATTACK_DAMAGE.getName();
             modifiers.removeAll(damage);
             modifiers.put(damage, new AttributeModifier(ATTACK_DAMAGE_MODIFIER, "Weapon modifier", legacyDamage, 0));
-            if (PortConfig.classicSwing) {
-                String speed = SharedMonsterAttributes.ATTACK_SPEED.getName();
-                modifiers.removeAll(speed);
-                modifiers.put(speed, new AttributeModifier(ATTACK_SPEED_MODIFIER, "Weapon modifier", 1020D, 0));
-            }
+            String speed = SharedMonsterAttributes.ATTACK_SPEED.getName();
+            modifiers.removeAll(speed);
+            modifiers.put(speed, new AttributeModifier(ATTACK_SPEED_MODIFIER, "Weapon modifier", PortConfig.attackSpeed - 4D, 0));
         }
         return modifiers;
     }

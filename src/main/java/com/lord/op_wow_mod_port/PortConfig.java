@@ -4,13 +4,14 @@ import java.io.File;
 import net.minecraftforge.common.config.Configuration;
 
 final class PortConfig {
-    static boolean generateOre = true, classicSwing = true, legacyArmor = true;
+    static boolean generateOre = true, legacyArmor = true;
     static boolean eggRecipes = true, enchantedRecipes = true;
     static int attempts = 20, veinSize = 50, minY = 0, maxY = 256;
     static int[] dimensions = {0};
     static int weaponDurability = 1000000000, armorDurability = -1, bowDurability = -1;
     static float swordDamage = 1.0E34F, knifeDamage = 10F, scytheDamage = 1000F;
     static float smeltingExperience = 1000F;
+    static float attackSpeed = 1.6F, bowArrowSpeed = 20F;
     static int helmetArmor = 300000000, chestArmor = 800000000, legsArmor = 600000000, bootsArmor = 300000000;
 
     private PortConfig() {}
@@ -35,7 +36,9 @@ final class PortConfig {
         scytheDamage = c.getFloat("scytheMaterialDamage", w, 1000F, 0F, Float.MAX_VALUE, "Raw scythe material damage.");
         weaponDurability = c.getInt("meleeDurability", w, 1000000000, 0, Integer.MAX_VALUE, "Maximum damage value of melee weapons. Zero is unlimited.");
         bowDurability = c.getInt("bowDurability", w, -1, -1, Integer.MAX_VALUE, "Bow durability; -1 or 0 is unlimited.");
-        classicSwing = c.getBoolean("classicSwing", w, true, "Approximate the 1.7.10 melee attack timing instead of the 1.12 cooldown.");
+        bowArrowSpeed = c.getFloat("bowArrowSpeed", w, 20F, 0.1F, 64F, "Initial legendary bow projectile speed in blocks per tick. Vanilla bow maximum is 3. Gravity and spread are disabled.");
+        c.getCategory(w).remove("classicSwing");
+        attackSpeed = c.getFloat("attackSpeed", w, 1.6F, 0.1F, 1024F, "Melee attacks per second for the legendary sword, knife and scythe.");
         String ar = "armor";
         armorDurability = c.getInt("durabilityFactor", ar, -1, -1, 1000000, "Material durability multiplier; -1 or 0 is unlimited.");
         helmetArmor = c.getInt("helmetProtection", ar, 300000000, 0, 800000000, "Raw armor points.");

@@ -9,7 +9,7 @@ import net.minecraftforge.fml.common.event.FMLInitializationEvent;
 import net.minecraftforge.fml.common.registry.GameRegistry;
 
 @Mod(modid = OpWowModPort.ID, name = "Op Wow Mod Port", version = "@{MOD_VERSION}",
-        dependencies = "required-after:archaiclib@[1.53.0,)", acceptedMinecraftVersions = "[1.12.2]")
+        dependencies = "required-after:archaiclib@[1.40.1,)", acceptedMinecraftVersions = "[1.12.2]")
 public final class OpWowModPort {
     public static final String ID = "op_wow_mod_port";
     public static final String ORIGINAL_URL = "https://www.curseforge.com/minecraft/mc-mods/op-wow-1-7-10/files/2273794";

@@ -6,22 +6,7 @@
   "overrides": [
     {
       "predicate": {
-        "pulling": 1,
-        "pull": 0.05
-      },
-      "model": "op_wow_mod_port:item/legendary_bow_pull_1"
-    },
-    {
-      "predicate": {
-        "pulling": 1,
-        "pull": 0.7
-      },
-      "model": "op_wow_mod_port:item/legendary_bow_pull_2"
-    },
-    {
-      "predicate": {
-        "pulling": 1,
-        "pull": 0.9
+        "pulling": 1
       },
       "model": "op_wow_mod_port:item/legendary_bow_pull_3"
     }

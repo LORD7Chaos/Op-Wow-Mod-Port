@@ -1,19 +1,19 @@
-# CleanroomModTemplate
+# OP WOW Mod Port
 
-A mod development template for Cleanroom. Requires Cleanroom 0.7.0 or above. Uses [CleanroomGradle](https://github.com/CleanroomMC/CleanroomGradle) and [Conventions](https://github.com/CleanroomMC/Conventions).
+An unofficial code-only port of OP WOW Mod from Minecraft 1.7.10 to 1.12.2.
 
-## Getting Started
+This project contains no original assets. Original textures are loaded from the original mod through ArchaicLib.
 
-1. Set `root_package`, `mod_id` and `mod_name` in `gradle.properties`, and move the sources to match.
-2. Set `conventions.license`, then run `./gradlew extractConventions applyLicenseHeader`.
-3. Run `./gradlew runClient`.
+## Requirements
 
-Every other option is documented next to its property in `gradle.properties`.
+- Minecraft 1.12.2
+- Cleanroom Loader
+- ArchaicLib 1.40.1
+- Original OP WOW MOD 1.0 JAR
 
-## Versioning
+## Credits
 
-The version is computed from git tags. Tag `1.0.0` on `main` to release it, `./gradlew -q printVersion` prints the current value.
+- [Original mod](https://www.curseforge.com/minecraft/mc-mods/op-wow-1-7-10) by onigiri_chirashi.
+- [ArchaicLib](https://www.curseforge.com/minecraft/mc-mods/archaiclib) by electrifiedded.
 
-## Tokens
-
-`@{NAME}` markers in classes and resources are replaced at build time. `tokens.properties` declares them.
+All rights to the original content belong to their respective owners.
