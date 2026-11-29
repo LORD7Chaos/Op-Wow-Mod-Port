@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "op_wow_mod_port:blocks/coreglass"
+  }
+}

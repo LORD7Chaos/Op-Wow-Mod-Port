@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "op_wow_mod_port:items/reaper"
+  }
+}
