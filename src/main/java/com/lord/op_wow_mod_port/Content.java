@@ -87,7 +87,7 @@ public final class Content {
 
     private static Item weapon(String id, String translation, String material, float damage) {
         Item.ToolMaterial m = EnumHelper.addToolMaterial(material, 5, -1, 100F, damage, 10);
-        return item(new LegendarySword(m, damage), id, translation, TAB);
+        return item(new LegendarySword(m, damage, "legendary_sword".equals(id), "legendary_scythe".equals(id)), id, translation, TAB);
     }
 
     private static Item armor(ItemArmor.ArmorMaterial material, EntityEquipmentSlot slot, String id, String translation, int points) {

@@ -31,10 +31,10 @@ final class PortConfig {
             c.get(g, "maxYExclusive", 256).set(maxY);
         }
         String w = "weapons";
-        swordDamage = c.getFloat("swordMaterialDamage", w, 1.0E34F, 0F, Float.MAX_VALUE, "Raw tool material damage. Minecraft may cap effective attack attributes.");
+        swordDamage = c.getFloat("swordMaterialDamage", w, 1.0E34F, 0F, Float.MAX_VALUE, "Raw legendary sword material damage. True damage on a fully charged hit bypasses the vanilla attack attribute cap and standard damage reductions.");
         knifeDamage = c.getFloat("knifeMaterialDamage", w, 10F, 0F, Float.MAX_VALUE, "Raw knife material damage.");
         scytheDamage = c.getFloat("scytheMaterialDamage", w, 1000F, 0F, Float.MAX_VALUE, "Raw scythe material damage.");
-        weaponDurability = c.getInt("meleeDurability", w, 1000000000, 0, Integer.MAX_VALUE, "Maximum damage value of melee weapons. Zero is unlimited.");
+        weaponDurability = c.getInt("meleeDurability", w, 1000000000, 0, Integer.MAX_VALUE, "Maximum damage value of the legendary knife and scythe. The legendary sword is always unbreakable. Zero is unlimited.");
         bowDurability = c.getInt("bowDurability", w, -1, -1, Integer.MAX_VALUE, "Bow durability; -1 or 0 is unlimited.");
         bowArrowSpeed = c.getFloat("bowArrowSpeed", w, 20F, 0.1F, 64F, "Initial legendary bow projectile speed in blocks per tick. Vanilla bow maximum is 3. Gravity and spread are disabled.");
         c.getCategory(w).remove("classicSwing");
